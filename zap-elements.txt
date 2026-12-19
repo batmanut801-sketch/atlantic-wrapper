@@ -1,0 +1,1 @@
+! Elements removed from the page on load, one CSS selector per line.
